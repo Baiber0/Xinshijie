@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>一抹红晚霞 — 趣味阅读页面（预览）</title>
+  <style>
+    :root{--sun1:#ff6b6b;--sun2:#ff9a6b;--bg:#fff7f2;--card:#ffffffcc}
+    body{font-family: "Microsoft YaHei", "PingFang SC", Arial, sans-serif; margin:0; background:linear-gradient(180deg,var(--bg),#fff); color:#222;}
+    header{height:240px; display:flex; align-items:flex-end; padding:24px; color:#fff; position:relative; overflow:hidden;}
+    .sunset{
+      position:absolute; inset:0; background:linear-gradient(180deg,#ffa07a 0%, #ff6b6b 35%, #6b0b0b 100%);
+      transform:skewY(-3deg) scale(1.1);
+      filter:blur(14px) saturate(120%);
+      z-index:0;
+    }
+    header .title{
+      position:relative; z-index:2; margin-left:18px;
+      text-shadow:0 3px 18px rgba(0,0,0,0.35);
+    }
+    h1{font-size:28px; margin:0 0 6px 0;}
+    .by{opacity:0.95;font-size:14px}
+    nav{position:relative; z-index:2; margin-top:8px;}
+    .container{max-width:980px;margin: -64px auto 48px; padding:18px; display:grid; grid-template-columns: 1fr 340px; gap:20px;}
+    .card{background:var(--card); border-radius:12px; padding:16px; box-shadow:0 6px 24px rgba(0,0,0,0.06);}
+    .story{white-space:pre-wrap; line-height:1.9; font-size:16px; padding-right:8px; max-height:520px; overflow:auto;}
+    .controls{display:flex; gap:8px; flex-wrap:wrap; margin-bottom:10px;}
+    button{background:#fff;border:1px solid #eee;padding:8px 12px;border-radius:8px;cursor:pointer;}
+    .vocab{border-bottom:1px dashed rgba(255,255,255,0.5); cursor:pointer; color:inherit; position:relative; padding-bottom:2px;}
+    .tooltip{position:absolute; left:0; top:100%; background:#fff; color:#111; border-radius:8px; padding:8px; box-shadow:0 6px 18px rgba(0,0,0,0.12); display:none; width:220px; z-index:10;}
+    .side h3{margin-top:0;}
+    .prompt{margin-bottom:10px;}
+    textarea{width:100%; min-height:90px; resize:vertical; padding:8px; border-radius:8px; border:1px solid #ddd;}
+    .quiz li{margin:8px 0; list-style:none;}
+    .quiz button{margin-top:8px;}
+    .postcard{display:flex; gap:8px; align-items:center;}
+    .small{font-size:13px; color:#666; margin-top:8px;}
+    footer{max-width:980px;margin:0 auto 36px; text-align:center; color:#666; font-size:13px;}
+    /* Responsive */
+    @media (max-width:900px){ .container{grid-template-columns:1fr;} header{height:200px;} }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="sunset" aria-hidden="true"></div>
+    <div class="title">
+      <h1>一抹红晚霞 — 趣味阅读页面（预览）</h1>
+      <div class="by">文 / 干子豪 · 原文载于（见页面底部） fileciteturn0file0</div>
+      <nav><small>主题：亲情 · 记忆 · 发现日常之美</small></nav>
+    </div>
+  </header>
+
+  <main class="container" role="main">
+    <section class="card">
+      <div class="controls">
+        <button id="read-all">朗读全文（语音合成）</button>
+        <button id="read-selection">朗读选中段落</button>
+        <button id="show-scan">显示/隐藏 主旨速览</button>
+        <button id="download-html">下载本页 HTML</button>
+      </div>
+
+      <div id="summary" class="card small" style="display:none; margin-bottom:12px;">
+        <strong>主旨速览：</strong>
+        <div>本文讲述作者与母亲因“红晚霞”这一意象产生的约定与回忆，体现了亲情对人生的慰藉与提醒：美好常在身边，不必执着于既定的成功，而应学会欣赏成长过程与身边的温暖。</div>
+      </div>
+
+      <article id="story" class="story" tabindex="0" aria-label="文章正文">
+一抹红晚霞
+
+文/干子豪
+
+我和母亲，都爱看那一抹红晚霞。
+
+这就像是一个约定，陪伴了我多年。后来，阔别了故乡，这个约定，也随着时间的流逝，而慢慢的消失在了记忆当中。
+
+一年秋天，枫叶染红了整座城市，我抬头望着孤零零的树叶，心中突然泛起了那一抹“红”。想起，许久未曾给母亲打过电话了。于是我便掏出手机，拨下了母亲的电话。
+
+电话那头，母亲说，家里的枫叶也红了。
+
+我笑着问母亲，最近是否有去看过晚霞。
+
+母亲顿了一下，缓缓地说，原来我还记得呀。
+
+挂了电话，我打算过几天回到家中，和母亲再去回忆一下这份“旧约”。
+
+秋风徐徐吹过，落日的余晖透过玻璃，落在我的手心。轰鸣着的高铁跨越南北，穿过一座座山，一条条河，一缕缕炊烟。记忆的碎片，似乎也在奔驰着的路途中慢慢被拾起，构建了一副美好的夕阳红。
+
+到了。到家了。
+
+母亲迎上来接过我手中的行李，不停地询问着我的境况。我望见，母亲乌黑的头发不知从何时起，居然生出来根根银丝。我心里酸酸的，想着，是否是我太久未曾见过她了，是否是我太久未曾问过她的身体是否安康了，是否每天都开心了。不等我想完，母亲便拉着我上了父亲的车。父亲默默的开着车，母亲满脸高兴的和我分享着他们近况，我望着窗外熟悉又陌生的故土，悄悄地，撒下了一滴泪。
+
+那几日，天气都不好，并不是看晚霞的最好时机。我做好了行程安排，每日吃过晚饭后，就和母亲骑着自行车去江畔，然后沿着江畔漫步，直到漫步到湖边，在儿时的故地，等待着红晚霞的出现。不凑巧的是，接连几日来，都瞅不见晚霞的影子，更别说红晚霞了。眼看着离开故乡的日子越来越近，我开始焦躁不安起来，不过，焦躁不安又有什么用呢？什么用也没有。
+
+只剩下最后一天了，我想，今晚，一定要看到红晚霞。那天的天气还不错，我和母亲踩上自行车，像儿时那样，沿着江畔一直走。鱼儿在江里嬉戏打闹，蜻蜓顺着河沿翩翩起舞，野生的甘菊也在杂草中探出了头颅，爆发出勃勃生机，一切都是那么有意思。
+
+到了湖边，我望着平静的湖面，内心不经泛起了一丝涟漪，抬头望向远处，几个孩子在草地上嬉戏打闹，母亲们坐在一旁，安静的看着自己的孩子，我想，这又是多少人的“童年”呢？我转过头，望见了母亲。母亲平静的望着水面，我总是不知道她在想些什么，看不透她，她就像那塘湖水一般，既清澈见底，又深不可测。
+
+我抬头望了望天边，情况似乎并不太好。我焦急的的等待着，期待红晚霞的到来。夜色渐渐的笼罩了大地，人群也渐渐的消散开来。
+
+那晚，一抹红晚霞，失约了。不，不能说“失约”，或许只是我们的“一厢情愿”呢？我有些苦恼，一丝惆怅与悲伤笼上心头。我想，我怕是完成不了这个约定了。转身，却望见母亲在那捂着嘴偷笑，像是看透了我的心思一般。
+
+我问母亲：“您是不是看透了我的心思，为何偷笑？”
+
+母亲说：“你肯定觉得这次白来了，对吧？但是孩子，生命中总有许多事情不是为你而准备好的，总有许多不尽如意的地方，但是我们不应该悲伤，不应该气馁。不要觉得人生一定要实现所谓的‘成功’，更重要的是，要学会享受成长的过程。你看，至少我们在过来的路上，就见到了很多不一样的‘美好’。美好，不只存在你已有的认知中，更多的，是需要我们自己去寻觅的。用眼睛，用心。”
+
+我闭上眼睛，回到故乡路途的一切都在向我招手，一切是那么熟悉又那么陌生，新鲜的空气与我的灵魂交织在一起，让我瞬间回到了过去。
+
+“美好”，只能是那一抹红晚霞吗？我想，美好，不止是红晚霞。
+
+小时候，母亲拉着我的手，一起漫步在红晚霞之下，我和母亲都披上了红色的霞光，母亲说我像个英雄，而我也觉得母亲像个英雄，我们行走在傍晚的江畔；考学时，坐在教室中，身心俱疲、心力憔悴，当我坚持不下去的时候，母亲和我说，抬头望望窗外，红晚霞正等着你；离家后，各种工作忙的我焦头烂额，对家的思念越发浓重的时候，对成功越发期待的时候，母亲和我说，抬头望一望红晚霞吧，我们生活在同一片晚霞下，同一片大地上。我确乎是知道了什么。“红晚霞”一直都在呀！美好的并不止是红晚霞，还有母亲对我的那份爱呀！还有我在成长路上，一直鼓舞我的信念呀！在成功的路途中一直温暖我的一切呀！我为什么总是将他们视之不见呢？
+
+在千门万户的世界里，在时光飞逝的岁月中，我们在寻找些什么呢？我们在期盼些什么呢？光穿透时间的一切，有光的地方就有岁月，而岁月中，生命中，“美好”，一直都在，永远都在。我们总是“迷茫”的，追求着既定的“美好”，为何不肯停下脚步，去感受一下，身边的“美好”呢？
+
+晚风从我身边吹过，平静的湖面，开始泛起涟漪，变得荡漾开来。我们收拾好东西，踩上自行车，准备向家的方向进发。在离开之前，我打算再看一眼天边，回头望一望曾经的“美好”，作为最后的告别，即使没有晚霞，我想，我也释怀了。
+
+转过身去，荡漾的湖面又恢复了平静。
+
+晚霞。红晚霞！
+
+一丝。一抹！
+
+我惊喜的抬头望去，暮色渐浓的天边，闪烁出一抹红晚霞，像火苗一样，在晨昏线间骄傲的舞蹈。
+
+我惊喜的叫住母亲，母亲的眼睛，似乎被泪水朦胧了，她抹了抹眼角，却依旧微笑着对我说：“你看，该来的总会来的。”
+
+是呀，该来的，总会来的……
+      </article>
+
+      <div class="small" style="margin-top:12px;">
+        快试试：选中文字后点击“朗读选中段落”；在右侧你可以完成词语小百科、答题与明信片制作。
+      </div>
+    </section>
+
+    <aside class="side card">
+      <h3>词语小百科</h3>
+      <p>把鼠标移到下列词语上或点击它们查看解释：</p>
+      <div id="vocab-list">
+        <div><strong>阔别</strong>：长时间分别。</div>
+        <div><strong>余晖</strong>：夕阳西下时的光辉。</div>
+        <div><strong>惆怅</strong>：内心失落、哀伤。</div>
+        <div><strong>涟漪</strong>：水面被扰动后形成的波纹，也常用来比喻内心的细微波动。</div>
+      </div>
+
+      <hr/>
+      <h3>阅读小任务</h3>
+      <div class="prompt">
+        <label>1) 写给母亲的一句话（会保存在浏览器）</label>
+        <textarea id="note1" placeholder="写下想对母亲说的一句话..."></textarea>
+        <div style="display:flex;gap:8px;margin-top:8px;">
+          <button id="save-note">保存</button><button id="clear-note">清空</button>
+        </div>
+      </div>
+
+      <hr/>
+      <h3>小测验（主旨理解）</h3>
+      <ol class="quiz" id="quiz">
+        <li>
+          <div>1. 文中“红晚霞”最主要象征意义是什么？</div>
+          <label><input type="radio" name="q1" value="a"> A. 对童年景象的怀念</label><br/>
+          <label><input type="radio" name="q1" value="b"> B. 亲情与温暖的象征</label><br/>
+          <label><input type="radio" name="q1" value="c"> C. 天气变化的描写</label>
+        </li>
+        <li>
+          <div>2. 母亲在故事中提醒作者最重要的是：</div>
+          <label><input type="radio" name="q2" value="a"> A. 要追求成功</label><br/>
+          <label><input type="radio" name="q2" value="b"> B. 学会享受成长和发现身边的美好</label><br/>
+          <label><input type="radio" name="q2" value="c"> C. 多去看晚霞</label>
+        </li>
+      </ol>
+      <button id="check-quiz">提交答案</button>
+      <div id="quiz-result" class="small" style="margin-top:8px;"></div>
+
+      <hr/>
+      <h3>做一张明信片</h3>
+      <div class="postcard">
+        <div style="flex:1;">
+          <label>你的短句（会显示在明信片上）</label>
+          <input id="card-text" placeholder="写一句给家人/朋友的话" style="width:100%;padding:6px;border-radius:6px;border:1px solid #ddd;"/>
+          <div style="display:flex;gap:8px;margin-top:8px;">
+            <button id="preview-card">预览并下载 PNG</button>
+            <button id="quick-reset">重置</button>
+          </div>
+          <div class="small">提示：点击“预览并下载 PNG”会生成一张带有晚霞背景的可下载图片。</div>
+        </div>
+      </div>
+
+      <hr/>
+      <h3>作者 & 来源</h3>
+      <div class="small">作者：干子豪<br/>原文文件：用户上传的《一抹红晚霞（干子豪）.docx》 fileciteturn0file0</div>
+    </aside>
+  </main>
+
+  <footer>
+    已是预览版本 — 可下载完整 HTML 在本地打开体验全部交互（朗读功能使用浏览器的语音合成 API）。
+  </footer>
+
+  <script>
+    // Speech: read all or selection
+    function speak(text){ 
+      if(!('speechSynthesis' in window)){ alert('您的浏览器不支持语音合成。建议使用 Chrome / Edge / Safari。'); return; }
+      window.speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(text);
+      u.lang = 'zh-CN';
+      u.rate = 1;
+      window.speechSynthesis.speak(u);
+    }
+    document.getElementById('read-all').onclick = ()=> speak(document.getElementById('story').innerText);
+    document.getElementById('read-selection').onclick = ()=> {
+      const s = window.getSelection().toString().trim();
+      if(s) speak(s); else alert('请先选中你想朗读的段落或句子。');
+    };
+
+    // Save note to localStorage
+    const noteArea = document.getElementById('note1');
+    const saved = localStorage.getItem('yen_note1');
+    if(saved) noteArea.value = saved;
+    document.getElementById('save-note').onclick = ()=>{ localStorage.setItem('yen_note1', noteArea.value); alert('已保存到本地浏览器。'); };
+    document.getElementById('clear-note').onclick = ()=>{ noteArea.value=''; localStorage.removeItem('yen_note1'); };
+
+    // Quiz check
+    document.getElementById('check-quiz').onclick = ()=>{
+      const a1 = document.querySelector('input[name="q1"]:checked');
+      const a2 = document.querySelector('input[name="q2"]:checked');
+      if(!a1 || !a2){ alert('请先完成所有题目。'); return; }
+      let score = 0;
+      if(a1.value==='b') score++;
+      if(a2.value==='b') score++;
+      const txt = ['表现不错！','很好！','回答正确！'];
+      document.getElementById('quiz-result').innerText = `您得分：${score}/2 — ${score===2? '完全正确：您抓住了文章主旨。' : (score===1? '部分正确：再看看母亲的劝导段落。' : '未命中主旨：建议重读文章并关注母亲的对话。')}`;
+    };
+
+    // Download HTML (just save current DOM as file)
+    document.getElementById('download-html').onclick = ()=>{
+      const blob = new Blob([document.documentElement.outerHTML], {type:'text/html'});
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = '一抹红晚霞_趣味阅读预览.html';
+      a.click();
+    };
+
+    // Postcard canvas render & download
+    function wrapText(ctx, text, x, y, maxWidth, lineHeight){
+      const words = text.split(' ');
+      let line = '';
+      for(let n=0;n<words.length;n++){
+        const testLine = line + words[n] + ' ';
+        const metrics = ctx.measureText(testLine);
+        if(metrics.width > maxWidth && n>0){
+          ctx.fillText(line, x, y);
+          line = words[n] + ' ';
+          y += lineHeight;
+        } else {
+          line = testLine;
+        }
+      }
+      ctx.fillText(line, x, y);
+    }
+
+    document.getElementById('preview-card').onclick = ()=>{
+      const txt = document.getElementById('card-text').value || '一抹红晚霞，愿你常见好景。';
+      // create canvas
+      const canvas = document.createElement('canvas'); canvas.width=1200; canvas.height=800;
+      const ctx = canvas.getContext('2d');
+      // background gradient
+      const g = ctx.createLinearGradient(0,0,0,canvas.height);
+      g.addColorStop(0,'#ff9a6b'); g.addColorStop(0.5,'#ff6b6b'); g.addColorStop(1,'#6b0b0b');
+      ctx.fillStyle = g; ctx.fillRect(0,0,canvas.width,canvas.height);
+      // draw sun glow
+      const rg = ctx.createRadialGradient(600,220,20,600,220,300);
+      rg.addColorStop(0,'rgba(255,255,200,0.9)'); rg.addColorStop(1,'rgba(255,255,255,0)');
+      ctx.fillStyle = rg; ctx.fillRect(0,0,canvas.width,canvas.height);
+      // text
+      ctx.fillStyle = 'rgba(255,255,255,0.95)'; ctx.font='48px "Microsoft YaHei"'; ctx.textAlign='center';
+      const maxW = 1000;
+      // split into lines roughly by width
+      const words = txt.split(' ');
+      let lines = [], line='';
+      for(let w of words){
+        const test = (line + ' ' + w).trim();
+        if(ctx.measureText(test).width > maxW && line){ lines.push(line); line = w; } else { line = test; }
+      }
+      if(line) lines.push(line);
+      // draw author small line
+      ctx.font='26px "Microsoft YaHei"'; ctx.fillStyle='rgba(255,255,255,0.9)';
+      const startY = canvas.height/2 - (lines.length*34)/2;
+      ctx.textAlign='center';
+      for(let i=0;i<lines.length;i++){
+        ctx.font=(i===0? '48px "Microsoft YaHei"':'40px "Microsoft YaHei"');
+        ctx.fillText(lines[i], canvas.width/2, startY + i*56);
+      }
+      // footer
+      ctx.font='20px "Microsoft YaHei"'; ctx.fillText('来自：一抹红晚霞（干子豪）', canvas.width/2, canvas.height-48);
+      // download
+      const data = canvas.toDataURL('image/png');
+      const a = document.createElement('a'); a.href = data; a.download = '明信片_一抹红晚霞.png'; a.click();
+    };
+
+    document.getElementById('quick-reset').onclick = ()=>{ document.getElementById('card-text').value=''; };
+
+    // Tooltips for vocab (simple)
+    // In this preview, vocab list is static. If you want inline tooltips, you can expand.
+    // Accessibility: keyboard focus for story is allowed.
+  </script>
+</body>
+</html>
